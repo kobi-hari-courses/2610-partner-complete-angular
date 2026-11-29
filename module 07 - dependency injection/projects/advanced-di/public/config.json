@@ -1,0 +1,6 @@
+{
+    "language": "french", 
+    "direction": "rtl", 
+    "weekendDays": ["Friday", "Saturday"], 
+    "serverUrl": "http://localhost:3000"
+}
