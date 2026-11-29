@@ -20,3 +20,7 @@
 ### Module 6: Immutables
 * [Summary](./module%2006%20-%20immutables/README.md)
 * [Exercise](./module%2006%20-%20immutables/exercises/README.md)
+
+### Module 7: Dependency Injection
+* [Summary](./module%2007%20-%20dependency%20injection/README.md)
+* [Exercise](./module%2007%20-%20dependency%20injection/exercises/README.md)
