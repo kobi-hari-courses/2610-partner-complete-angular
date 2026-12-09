@@ -24,3 +24,6 @@
 ### Module 7: Dependency Injection
 * [Summary](./module%2007%20-%20dependency%20injection/README.md)
 * [Exercise](./module%2007%20-%20dependency%20injection/exercises/README.md)
+
+### Module 8: Routing
+* [Summary](./module%2008%20-%20routing/README.md)
