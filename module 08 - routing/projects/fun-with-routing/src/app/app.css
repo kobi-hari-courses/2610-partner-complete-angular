@@ -1,0 +1,23 @@
+:host {
+    display: flex;
+    flex-direction: column;
+
+    nav {
+        display: flex;
+        flex-direction: row;
+        background-color: lightgray;
+
+        a {
+            padding: 0.5rem 1rem;
+            background-color: lightgray;
+            text-decoration: none;
+            cursor: pointer;
+            color: black;
+
+            &.chosen {
+                background-color: darkgray;
+                color: white;
+            }
+        }
+    }
+}
