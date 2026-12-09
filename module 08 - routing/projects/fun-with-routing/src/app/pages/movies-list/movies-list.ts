@@ -1,4 +1,6 @@
-import { Component } from '@angular/core';
+import { Component, inject } from '@angular/core';
+import { MoviesService } from '../../services/movies.service';
+import { Router } from '@angular/router';
 
 @Component({
   imports: [],
@@ -6,4 +8,14 @@ import { Component } from '@angular/core';
   styleUrl: './movies-list.css',
   templateUrl: './movies-list.html',
 })
-export class MoviesList {}
+export default class MoviesList {
+  readonly #moviesService = inject(MoviesService);
+  readonly movies = this.#moviesService.movies;
+  readonly router = inject(Router);
+
+  gotoMovie(index: number) {
+    this.router.navigate(['movies', index]);
+
+  }
+
+}

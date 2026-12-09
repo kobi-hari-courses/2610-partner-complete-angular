@@ -6,4 +6,4 @@ import { Component } from '@angular/core';
   styleUrl: './movie-edit.css',
   templateUrl: './movie-edit.html',
 })
-export class MovieEdit {}
+export default class MovieEdit {}

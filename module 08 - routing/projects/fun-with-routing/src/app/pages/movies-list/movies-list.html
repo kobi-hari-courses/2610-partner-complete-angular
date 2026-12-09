@@ -1,1 +1,5 @@
-<p>movies-list works!</p>
+@for(movie of movies(); track movie.title) {
+    <div class="movie" (click)="gotoMovie($index)">
+        <span>{{ movie.title }}</span>
+    </div>
+}

@@ -7,7 +7,7 @@ import { ABC } from '../../tokens/abc.token';
   styleUrl: './home.css',
   templateUrl: './home.html',
 })
-export class Home {
+export default class Home {
   readonly abc = inject(ABC);
 
 }
