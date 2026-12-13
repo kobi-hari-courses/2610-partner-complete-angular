@@ -16,6 +16,8 @@ export default class MovieDetails {
     transform: numberAttribute
   });
 
+  readonly double = input.required<number>();
+
   readonly pi = input.required<number>();
   readonly caption = input.required<string>();
 

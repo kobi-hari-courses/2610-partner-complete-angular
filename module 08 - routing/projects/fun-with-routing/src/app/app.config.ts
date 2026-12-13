@@ -1,5 +1,5 @@
 import { ApplicationConfig, provideBrowserGlobalErrorListeners } from '@angular/core';
-import { provideRouter, withComponentInputBinding } from '@angular/router';
+import { provideRouter, withComponentInputBinding, withRouterResources } from '@angular/router';
 
 import { routes } from './app.routes';
 import { ABC } from './tokens/abc.token';
@@ -7,7 +7,10 @@ import { ABC } from './tokens/abc.token';
 export const appConfig: ApplicationConfig = {
   providers: [
     provideBrowserGlobalErrorListeners(),
-    provideRouter(routes, withComponentInputBinding()), 
+    provideRouter(routes, 
+      withComponentInputBinding(), 
+      withRouterResources()    
+    ), 
     {provide: ABC, useValue: 'root abc'}
   ]
 };

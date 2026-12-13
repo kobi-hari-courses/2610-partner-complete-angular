@@ -6,8 +6,10 @@
   <span class="auth">
     @if (auth.isLoggedIn()) {
       Logged In
+      <button (click)="auth.logout()">logout</button>
     } @else {
       Logged Out
+      <button (click)="auth.login()">login</button>
     }
   </span>
 </nav>
