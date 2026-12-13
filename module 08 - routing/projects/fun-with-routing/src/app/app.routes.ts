@@ -1,5 +1,6 @@
 import { Routes } from '@angular/router';
 import { ABC } from './tokens/abc.token';
+import Account from './pages/account/account';
 
 export const routes: Routes = [
     {path: '', redirectTo: 'home', pathMatch: 'full'},
@@ -9,7 +10,14 @@ export const routes: Routes = [
             { provide: ABC, useValue: 'home abc' }
         ]
      }, 
-    { path: 'account', loadComponent: () => import('./pages/account/account') }, 
-    { path: 'movies', loadComponent: () => import('./pages/movies-list/movies-list') }, 
-    { path: 'movies/:index', loadComponent: () => import('./pages/movie-details/movie-details') }
+    { path: 'account',
+        loadComponent: () => import('./pages/account/account'), 
+        loadChildren: () => import('./pages/account/account.routes').then(m => m.AccountRoutes)      
+    }, 
+    { path: 'movies', 
+        loadComponent: () => import('./pages/movies-list/movies-list'), 
+        children: [
+            { path: ':index', loadComponent: () => import('./pages/movie-details/movie-details') }
+        ]
+    }, 
 ];

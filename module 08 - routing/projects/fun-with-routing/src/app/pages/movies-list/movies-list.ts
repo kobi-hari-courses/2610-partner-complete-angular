@@ -1,9 +1,9 @@
 import { Component, inject } from '@angular/core';
 import { MoviesService } from '../../services/movies.service';
-import { Router } from '@angular/router';
+import { Router, RouterOutlet } from '@angular/router';
 
 @Component({
-  imports: [],
+  imports: [RouterOutlet],
   selector: 'app-movies-list',
   styleUrl: './movies-list.css',
   templateUrl: './movies-list.html',
