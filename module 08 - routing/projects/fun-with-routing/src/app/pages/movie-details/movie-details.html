@@ -1,6 +1,14 @@
 @let m = movie();
 
+
+
 <h1>{{ m.title }}</h1>
 <h2>by {{ m.director }}</h2>
 <p>{{ m.description }}</p>
 
+<button (click)="gotoEdit()">Edit...</button>
+
+<pre>
+    pi: {{ pi() }}
+    caption: {{ caption() }}
+</pre>

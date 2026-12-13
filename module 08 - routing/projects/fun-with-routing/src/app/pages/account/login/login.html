@@ -1,1 +1,7 @@
-<p>login works!</p>
+@if (isLoggedIn()) {
+  <h1>Status: Logged In</h1>
+  <button (click)="authService.logout()">Logout</button>
+} @else {
+  <h1>Status: Logged Out</h1>
+  <button (click)="authService.login()">Login</button>
+}

@@ -2,6 +2,14 @@
   <a routerLink="home" routerLinkActive="chosen">Home</a>
   <a routerLink="account" routerLinkActive="chosen">Account</a>
   <a routerLink="movies" routerLinkActive="chosen">Movies</a>
+
+  <span class="auth">
+    @if (auth.isLoggedIn()) {
+      Logged In
+    } @else {
+      Logged Out
+    }
+  </span>
 </nav>
 
 <pre>

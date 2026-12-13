@@ -1,6 +1,7 @@
 import { JsonPipe } from '@angular/common';
 import { Component, signal, inject, computed } from '@angular/core';
 import { RouterOutlet, RouterLink, RouterLinkActive, Router, isActive } from '@angular/router';
+import { AuthService } from './services/auth.service';
 
 @Component({
   selector: 'app-root',
@@ -10,6 +11,7 @@ import { RouterOutlet, RouterLink, RouterLinkActive, Router, isActive } from '@a
 })
 export class App {
   readonly router = inject(Router);
+  readonly auth = inject(AuthService);
 
   readonly isInMoviesList = isActive('/movies?x=3', this.router, {
   });

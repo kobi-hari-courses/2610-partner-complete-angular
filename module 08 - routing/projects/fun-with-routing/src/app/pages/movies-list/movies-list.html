@@ -8,3 +8,9 @@
 <div class="movie-details">
     <router-outlet/>
 </div>
+
+@if(!isCurrentNavigationNull()){
+  <div class="please-wait">
+    <p>Please wait, loading movie details...</p>
+  </div>
+}
