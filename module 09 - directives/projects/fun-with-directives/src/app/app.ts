@@ -3,11 +3,12 @@ import { HighlightDirective } from './highlight.directive';
 import { Blank } from './components/blank/blank';
 import { ImageTooltipDirective } from './image-tooltip.directive';
 import { CrazyButton } from './components/crazy-button/crazy-button';
+import { MouseMoveDirective } from './mouse-move.directive';
 
 
 @Component({
   selector: 'app-root',
-  imports: [HighlightDirective, Blank, ImageTooltipDirective, CrazyButton],
+  imports: [HighlightDirective, Blank, ImageTooltipDirective, CrazyButton, MouseMoveDirective],
   templateUrl: './app.html',
   styleUrl: './app.css'
 })

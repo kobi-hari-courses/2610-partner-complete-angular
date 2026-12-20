@@ -1,4 +1,4 @@
-:host {
+:host {    
     .images {
         display: flex;
         flex-direction: row;
@@ -7,5 +7,11 @@
         img {
             width: 100px;
         }
+    }
+
+    .special {
+        width: 200px;
+        height: 200px;
+        background: radial-gradient(circle at var(--mouse-x) var(--mouse-y), white, black);
     }
 }
