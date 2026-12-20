@@ -27,3 +27,6 @@
 
 ### Module 8: Routing
 * [Summary](./module%2008%20-%20routing/README.md)
+
+### Module 9: Directives
+* [Summary](./module%2009%20-%20directives/README.md)
