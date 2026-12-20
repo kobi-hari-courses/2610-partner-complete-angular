@@ -1,3 +1,6 @@
+<button>Hello</button>
+<button>World</button>
+
 <header id="top" class="page-header">
   <h1 class="page-title">A Beginner's Guide to Gardening</h1>
   <p class="subtitle">Small steps for growing a greener space, indoors or out.</p>
@@ -9,6 +12,16 @@
   </nav>
 </header>
 
+<div class="images">
+  <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSZ4F0CAwtJUGXaJ6gnXbfj6vAPVBmrZSlVtPSgWzu0_g&s=10"/>
+  <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRhSVga8qmMg9C18JwiV6vZWWC36GAsG3LK7r8ERXsmmw&s=10"/>
+</div>
+
+<app-blank 
+  #blanky="simun"
+ highlight="yellow"  (thirdClick)="onThirdClick($event)" />
+
+
 <input type="text" value="bla bla bla"/>
 <input type="number" value="42"/>
 <input type="email" value="example@example.com"/>
@@ -16,7 +29,9 @@
 <main class="page-content">
   <article class="garden-guide">
     <section id="getting-started" class="guide-section" aria-labelledby="getting-started-heading" data-topic="basics">
-      <h2 id="getting-started-heading" class="x section-title">Getting started</h2>
+      <h2 id="getting-started-heading" class="x section-title"
+        highlight
+      >Getting started</h2>
       <p aria-label="Getting started paragraph">
         Gardening doesn't require a large yard or years of experience. A sunny
         windowsill, a few containers, and some patience are enough to begin.
